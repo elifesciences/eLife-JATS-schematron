@@ -1,6 +1,6 @@
 declare variable $sch := doc('../../src/schematron.sch');
 (: Get latest zip from https://doi.org/10.5281/zenodo.6347574 :)
-let $json := json:parse(file:read-text('/Users/fredatherden/Desktop/ror.json'))
+let $json := json:parse(file:read-text('/Users/gilbertj/Desktop/ror.json'))
 let $src := substring-before($sch/base-uri(),'schematron.sch')
 let $api-query := 'https://api.crossref.org/works?filter=type-name:Grant&amp;facet=funder-doi:*,ror-id:*'
 let $response := json:parse(fetch:text($api-query))
@@ -53,4 +53,4 @@ let $grant-doi-registering-funder-rors := for $obj in $response//*:facets/*:ror-
   return <ror status="{$status}" grant-dois="{$registers-grant-dois}">{($id,$fundrefs,$name,$cities,$country,$relationships)}</ror>
 }</rors>
 
-return file:write(($src||'rors.xml'),$list, map{"indent":"yes"})
+return file:write(($src||'rors.xml'),$list, map{"indent":true()})

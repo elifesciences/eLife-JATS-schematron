@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-folder=/Users/fredatherden/Documents/GitHub/eLife-JATS-schematron/
+folder=/Users/gilbertj/Documents/GitHub/eLife-JATS-schematron/
 cd $folder
 grantFolder=${folder}grant-dois
 
@@ -43,7 +43,7 @@ echo "all DataCite data retrieved"
 echo "Retrieving Crossref grant data"
 
 cursor="*"
-crossrefApi="https://api.crossref.org/works?filter=type:grant&rows=1000&mailto=f.atherden@elifesciences.org"
+crossrefApi="https://api.crossref.org/works?filter=type:grant&rows=1000&mailto=production@elifesciences.org"
 counter=1
 
 while true; do
