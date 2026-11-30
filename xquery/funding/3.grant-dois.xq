@@ -58,4 +58,4 @@ let $new-rors :=
   )
   return $copy
 
-return file:write($src||'rors.xml', $new-rors, map{"indent":"yes"})
+return file:write($src||'rors.xml', $new-rors, map{"indent":true()})
