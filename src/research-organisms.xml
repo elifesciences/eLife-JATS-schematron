@@ -1012,6 +1012,10 @@
     <organism type="species" regex="o\.\p{Zs}?sandara">O. sandara</organism>
     <organism type="species" regex="otocelis\p{Zs}?westbladi">Otocelis westbladi</organism>
     <organism type="species" regex="o\.\p{Zs}?westbladi">O. westbladi</organism>
+    <organism type="species" regex="padda\p{Zs}?fuscata">Padda fuscata</organism>
+    <organism type="species" regex="p\.\p{Zs}?fuscata">P. fuscata</organism>
+    <organism type="species" regex="padda\p{Zs}?oryzivora">Padda oryzivora</organism>
+    <organism type="species" regex="p\.\p{Zs}?oryzivora">P. oryzivora</organism>
     <organism type="species" regex="pan\p{Zs}?paniscus">Pan paniscus</organism>
     <organism type="species" regex="p\.\p{Zs}?paniscus">P. paniscus</organism>
     <organism type="species" regex="pan\p{Zs}?troglodytes">Pan troglodytes</organism>
@@ -1342,6 +1346,22 @@
     <organism type="species" regex="s\.\p{Zs}?mediterranea">S. mediterranea</organism>
     <organism type="species" regex="scutellosaurus\p{Zs}?lawleri">Scutellosaurus lawleri</organism>
     <organism type="species" regex="s\.\p{Zs}?lawleri">S. lawleri</organism>
+    <organism type="species" regex="serinus\p{Zs}?alario">Serinus alario</organism>
+    <organism type="species" regex="s\.\p{Zs}?alario">S. alario</organism>
+    <organism type="species" regex="serinus\p{Zs}?canaria">Serinus canaria</organism>
+    <organism type="species" regex="s\.\p{Zs}?canaria">S. canaria</organism>
+    <organism type="species" regex="serinus\p{Zs}?canicollis">Serinus canicollis</organism>
+    <organism type="species" regex="s\.\p{Zs}?canicollis">S. canicollis</organism>
+    <organism type="species" regex="serinus\p{Zs}?flavivertex">Serinus flavivertex</organism>
+    <organism type="species" regex="s\.\p{Zs}?flavivertex">S. flavivertex</organism>
+    <organism type="species" regex="serinus\p{Zs}?nigriceps">Serinus nigriceps</organism>
+    <organism type="species" regex="s\.\p{Zs}?nigriceps">S. nigriceps</organism>
+    <organism type="species" regex="serinus\p{Zs}?pusillus">Serinus pusillus</organism>
+    <organism type="species" regex="s\.\p{Zs}?pusillus">S. pusillus</organism>
+    <organism type="species" regex="serinus\p{Zs}?serinus">Serinus serinus</organism>
+    <organism type="species" regex="s\.\p{Zs}?serinus">S. serinus</organism>
+    <organism type="species" regex="serinus\p{Zs}?syriacus">Serinus syriacus</organism>
+    <organism type="species" regex="s\.\p{Zs}?syriacus">S. syriacus</organism>
     <organism type="species" regex="sporofaciens\p{Zs}?musculi">Sporofaciens musculi</organism>
     <organism type="species" regex="s\.\p{Zs}?musculi">S. musculi</organism>
     <organism type="species" regex="staphylococcus\p{Zs}?aureus">Staphylococcus aureus</organism>
